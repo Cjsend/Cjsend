@@ -27,18 +27,6 @@
   <img src="./assets/terminal.svg" alt="terminal animado" width="85%" />
 </div>
 
-<br>
-
-
-
-- 🎓 Técnico em ADS pelo **Senac**, rumo à faculdade de **Engenharia de Software**
-- 🐍 Curso de Python do básico ao avançado (Udemy)
-- 🌐 Concluí **Gerenciamento de Ameaças Cibernéticas** na **Cisco Networking Academy** (via Senac DF) ✅
-- 🇺🇸 Inglês **intermediário**, lendo documentação e estudando conteúdo de segurança em inglês
-- 🔐 Meu foco agora: **cibersegurança**
-- 🌱 Estudando: redes, Linux, segurança ofensiva e defensiva
-
-<br>
 
 ## 🛠️ Arsenal
 
