@@ -43,21 +43,6 @@
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
 </div>
 
-<br>
-
-```text
- NÍVEL DE XP  ─────────────────────────────────────────
- HTML / CSS      [██████████░░]  💪 conheço bem
- Python          [████████░░░░]  📈 evoluindo forte
- SQL             [██████░░░░░░]  📈 evoluindo
- JavaScript      [█████░░░░░░░]  📈 evoluindo
- Linux / Redes   [████░░░░░░░░]  🎯 aprendendo
- Cibersegurança  [███░░░░░░░░░]  🎯 missão principal
- Inglês          [███████░░░░░]  🇺🇸 intermediário
- ───────────────────────────────────────────────────────
-```
-
-<br>
 
 ## 🏅 Certificações e Idiomas
 
