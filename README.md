@@ -29,22 +29,7 @@
 
 <br>
 
-## 👨‍💻 Sobre mim
 
-```python
-class CarlosJosue:
-    def __init__(self):
-        self.formacao   = "Técnico em Análise e Desenvolvimento de Sistemas (Senac)"
-        self.proximo    = "Engenharia de Software 🎓"
-        self.foco_atual = ["Cibersegurança", "Python", "Banco de Dados"]
-        self.idiomas    = ["Português (nativo)", "Inglês (intermediário) 🇺🇸"]
-        self.certificado = "Gerenciamento de Ameaças Cibernéticas (Cisco)"
-        self.local      = "Brasília, DF 🇧🇷"
-        self.objetivo   = "Virar profissional de segurança da informação"
-
-    def status(self):
-        return "Estudando todo dia e construindo projetos 🚀"
-```
 
 - 🎓 Técnico em ADS pelo **Senac**, rumo à faculdade de **Engenharia de Software**
 - 🐍 Curso de Python do básico ao avançado (Udemy)
